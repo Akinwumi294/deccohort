@@ -1,3 +1,6 @@
-    console.log("hello world")
-    console.log(59)
-    console.log("welcome")
+let num = Math.random();
+let multiple = num * 11;
+console.log(multiple)
+
+let wholenum = Math.floor(multiple);
+console.log(wholenum)
